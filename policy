@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tiqin – Privacy Policy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+    body {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+        system-ui, -system-ui, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+    h1, h2, h3 {
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 0.25rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin-top: 1.5rem;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 1.1rem;
+    }
+    p {
+      margin: 0.5rem 0 0.75rem;
+    }
+    ul {
+      margin: 0.25rem 0 0.75rem 1.2rem;
+    }
+    strong {
+      font-weight: 600;
+    }
+    .meta {
+      color: #777;
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    a {
+      color: #007aff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #ddd;
+      margin: 1.5rem 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tiqin – Privacy Policy</h1>
+  <p class="meta">Last updated: 26 November 2025</p>
+
+  <p>
+    This Privacy Policy describes how <strong>Tiqin</strong> (“the App”, “we”, “us”, or “our”)
+    collects, uses, and protects information when you use our custom keyboard and companion app.
+    We are committed to respecting your privacy, minimizing data collection, and giving you
+    clear information about how your data is handled.
+  </p>
+
+  <hr />
+
+  <h2>1. Overview</h2>
+  <p>
+    Tiqin is a custom keyboard and companion app designed for service-based professionals.
+    It allows you to:
+  </p>
+  <ul>
+    <li>Create and manage message templates inside the app</li>
+    <li>Use these templates as quick replies via the Tiqin keyboard in your messaging apps</li>
+    <li>View your availability and support basic scheduling directly from the keyboard</li>
+  </ul>
+  <p>
+    Our goal is to help you work faster and stay organized while minimizing how much personal data
+    we process and store.
+  </p>
+
+  <h2>2. Information We Do <em>Not</em> Collect</h2>
+  <p>
+    The Tiqin keyboard is designed with privacy in mind. As of the current version:
+  </p>
+  <ul>
+    <li>
+      <strong>We do not record or store what you type</strong> in other apps using the keyboard
+      (e.g., your messages, passwords, credit card numbers, or other sensitive content).
+    </li>
+    <li>
+      <strong>We do not track your conversations</strong>, message content, or contacts from your
+      messaging apps.
+    </li>
+    <li>
+      <strong>We do not sell your data</strong> to third parties.
+    </li>
+  </ul>
+  <p>
+    Any access the keyboard has is limited to providing its core functionality:
+    showing templates, inserting your selected template into the current text field,
+    and displaying calendar-related information (if configured).
+  </p>
+
+  <h2>3. Information We May Collect</h2>
+  <p>
+    To make Tiqin work as intended, the app may process or store the following types of information:
+  </p>
+
+  <h3>3.1 Templates and Configuration</h3>
+  <p>
+    When you create templates, categories, or settings in the Tiqin app, this information is stored
+    locally on your device and used to provide:
+  </p>
+  <ul>
+    <li>Your list of templates and quick replies</li>
+    <li>Any labels, titles, or pricing information you define</li>
+    <li>Basic configuration options for the keyboard and app</li>
+  </ul>
+  <p>
+    These templates are under your control and are not shared with other users by default.
+  </p>
+
+  <h3>3.2 Calendar and Scheduling Data</h3>
+  <p>
+    If Tiqin integrates with your calendar (for example, to show availability inside the keyboard),
+    we may read:
+  </p>
+  <ul>
+    <li>Free/busy information or event times</li>
+    <li>Limited event metadata necessary to show schedule blocks</li>
+  </ul>
+  <p>
+    This data is used only to display your availability and help you schedule appointments.
+    We do not use this information for advertising or unrelated analytics.
+  </p>
+
+  <h3>3.3 Device and Usage Information</h3>
+  <p>
+    We may collect limited technical and usage information, such as:
+  </p>
+  <ul>
+    <li>App version, device model, and operating system version</li>
+    <li>Anonymous statistics on feature usage (e.g., how often quick replies are used)</li>
+    <li>Crash reports or performance logs</li>
+  </ul>
+  <p>
+    This information helps us improve stability, performance, and usability. Where possible,
+    this data is collected in an aggregated or anonymized form.
+  </p>
+
+  <h2>4. How We Use Your Information</h2>
+  <p>We use the information we collect solely to:</p>
+  <ul>
+    <li>Provide and maintain the core functionality of the app and keyboard</li>
+    <li>Store and display your templates and settings</li>
+    <li>Show calendar availability to support scheduling</li>
+    <li>Improve app performance, reliability, and user experience</li>
+    <li>Respond to support requests or feedback, if you contact us</li>
+  </ul>
+
+  <h2>5. Data Storage and Security</h2>
+  <p>
+    In general, templates and configuration data are stored locally on your device.
+    If we introduce optional cloud backup or sync in the future, we will update this
+    Privacy Policy to explain how that data is handled.
+  </p>
+  <p>
+    We use industry-standard measures to protect your information from unauthorized access,
+    alteration, or destruction. However, no method of transmission or storage over the
+    internet can be guaranteed to be 100% secure.
+  </p>
+
+  <h2>6. Third-Party Services</h2>
+  <p>
+    Tiqin may use third-party services (such as analytics providers or crash reporting tools)
+    to help us understand app performance and improve the product. These services may collect
+    limited technical information, such as device type, operating system version, anonymized
+    usage events, or crash logs.
+  </p>
+  <p>
+    We do not share your templates, message content, or calendar details with third-party
+    marketers or advertising networks.
+  </p>
+
+  <h2>7. Children’s Privacy</h2>
+  <p>
+    Tiqin is designed for use by adults and business users, not children. We do not knowingly
+    collect personal data from children under the age required by applicable law in your region.
+    If you believe that a child has provided us with personal information, please contact us so
+    we can delete it.
+  </p>
+
+  <h2>8. International Data Transfers</h2>
+  <p>
+    Depending on where you are located and which services we use, your information may be
+    processed or stored in other countries. We will take appropriate steps to ensure that your
+    information receives adequate protection in line with applicable data protection laws.
+  </p>
+
+  <h2>9. Your Rights and Choices</h2>
+  <p>
+    Depending on your location, you may have certain rights regarding your personal data,
+    such as the right to:
+  </p>
+  <ul>
+    <li>Access the data we hold about you</li>
+    <li>Request correction of inaccurate information</li>
+    <li>Request deletion of your data, where applicable</li>
+    <li>Object to or restrict certain types of processing</li>
+  </ul>
+  <p>
+    Because Tiqin is built to store most data on your own device, you can often manage
+    your information directly by editing or deleting templates and settings within the app,
+    or by uninstalling the app and/or keyboard.
+  </p>
+
+  <h2>10. Changes to This Privacy Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time to reflect changes in the app,
+    in our practices, or in applicable laws. When we make material changes, we will update
+    the “Last updated” date at the top of this page. We encourage you to review this Policy
+    periodically.
+  </p>
+
+  <h2>11. Contact Us</h2>
+  <p>
+    If you have any questions or concerns about this Privacy Policy or how your data is handled,
+    you can contact us at:
+  </p>
+  <p>
+    <strong>Tropical Balance Studio</strong><br />
+    Email: <a href="mailto:YOUR_EMAIL_ADDRESS">rahel.luder@outlook.com</a><br />
+    Country/Region: Indonesia
+  </p>
+
+  <p>
+    Please include “Tiqin Privacy” in the subject line of your message so we can direct
+    your request appropriately.
+  </p>
+</body>
+</html>
